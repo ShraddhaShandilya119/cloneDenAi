@@ -1,0 +1,725 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DaSetu AI - Building Intelligent Bridges</title>
+    <meta name="description" content="DaSetu AI bridges intelligent solutions across Healthcare, Education, Legal, Cybersecurity, Enterprise, and Document processing.">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header Navigation Bar -->
+    <header class="site-header" id="siteHeader">
+        <div class="header-container">
+            <!-- Brand Logo -->
+            <a href="#" class="logo-container" aria-label="DaSetu AI Home">
+                <img src="image/logo.jpeg" alt="DaSetu AI - Building Intelligent Bridges" class="logo-img">
+            </a>
+
+            <!-- Navigation Links -->
+            <nav>
+                <ul class="nav-menu" id="navMenu">
+                    <li class="nav-item">
+                        <a href="#home" class="nav-link active">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#solutions" class="nav-link">
+                            Solutions
+                            <svg class="chevron-icon" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z"/>
+                            </svg>
+                        </a>
+                        <div class="dropdown-menu">
+                            <a href="#healthcare" class="dropdown-item">Healthcare AI</a>
+                            <a href="#education" class="dropdown-item">Education & EdTech</a>
+                            <a href="#legal" class="dropdown-item">Legal Intelligence</a>
+                            <a href="#cybersecurity" class="dropdown-item">Cybersecurity</a>
+                            <a href="#enterprise" class="dropdown-item">Enterprise Solutions</a>
+                            <a href="#documents" class="dropdown-item">Document AI</a>
+                        </div>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#industries" class="nav-link">Industries</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#success-stories" class="nav-link">Success Stories</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#about" class="nav-link">About Us</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#resources" class="nav-link">
+                            Resources
+                            <svg class="chevron-icon" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z"/>
+                            </svg>
+                        </a>
+                        <div class="dropdown-menu">
+                            <a href="#whitepapers" class="dropdown-item">Whitepapers</a>
+                            <a href="#case-studies" class="dropdown-item">Case Studies</a>
+                            <a href="#documentation" class="dropdown-item">API Documentation</a>
+                            <a href="#blog" class="dropdown-item">Insights & Blog</a>
+                        </div>
+                    </li>
+                </ul>
+            </nav>
+
+            <!-- Action Button -->
+            <div class="header-actions">
+                <a href="#contact" class="contact-btn">Contact Us</a>
+            </div>
+
+            <!-- Mobile Menu Toggle Button -->
+            <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle navigation">
+                &#9776;
+            </button>
+        </div>
+    </header>
+
+    <!-- Main Hero Section -->
+    <main>
+        <section class="hero-section" id="home">
+            <div class="hero-bg-wrapper">
+                <img src="image/banner.jpeg" alt="DaSetu AI City Bridge Network" class="hero-bg-img">
+            </div>
+            <div class="hero-gradient-overlay"></div>
+
+            <div class="hero-container">
+                <!-- Left Content Area -->
+                <div class="hero-text-area">
+                    <h1 class="hero-title">
+                        Building Intelligent<br>
+                        Bridges Between<br>
+                        <span class="highlight-teal">Business</span> and <span class="highlight-teal">AI</span>
+                    </h1>
+                    <p class="hero-description">
+                        Enterprise AI, Intelligent Automation and Cybersecurity solutions that help organizations automate operations, improve decision-making and accelerate digital transformation.
+                    </p>
+                    <div class="hero-cta-group">
+                        <a href="#solutions" class="btn-explore">
+                            Explore Solutions <span class="arrow-icon">&rarr;</span>
+                        </a>
+                        <a href="#contact" class="btn-experts">
+                            Talk to AI Experts
+                            <svg class="whatsapp-icon" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M12.012 2c-5.506 0-9.989 4.478-9.99 9.984 0 1.764.459 3.486 1.333 5.002l-1.417 5.176 5.297-1.389c1.464.798 3.116 1.218 4.773 1.219h.004c5.507 0 9.99-4.479 9.99-9.985 0-2.667-1.038-5.174-2.924-7.06-1.886-1.886-4.393-2.925-7.06-2.925zm0 1.667c5.031 0 9.124 4.093 9.125 9.125 0 2.436-.948 4.726-2.669 6.447-1.721 1.721-4.011 2.669-6.448 2.669h-.003c-1.52 0-3.033-.393-4.37-1.137l-.313-.173-3.242.85.864-3.158-.2-.319c-.815-1.298-1.246-2.797-1.245-4.331 0-5.032 4.093-9.124 9.124-9.125z"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Right Video Play Button Overlay -->
+                <div class="hero-video-area">
+                    <button class="watch-video-btn" id="watchVideoBtn" aria-label="Watch Video">
+                        <div class="play-icon-circle">
+                            <svg class="play-svg" viewBox="0 0 24 24">
+                                <polygon points="9,6 18,12 9,18" fill="#2dd4bf"></polygon>
+                            </svg>
+                        </div>
+                        <span class="watch-video-text">Watch Video</span>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- 50/50 Overlapping Floating Brand Section -->
+        <section class="trusted-section">
+            <div class="trusted-bar-wrapper">
+                <div class="trusted-bar-container">
+                    <div class="trusted-bar">
+                        <!-- Logo 1: HCA Healthcare -->
+                        <div class="trusted-item">
+                            <img src="image/logo1.png" alt="HCA Healthcare" class="trusted-logo logo-hca">
+                        </div>
+
+                        <!-- Logo 2: WellSky -->
+                        <div class="trusted-item">
+                            <img src="image/logo2.png" alt="WellSky" class="trusted-logo logo-wellsky">
+                        </div>
+
+                        <!-- Logo 3: Epic with TRUSTED BY ENTERPRISES WORLDWIDE header -->
+                        <div class="trusted-item center-item">
+                            <span class="trusted-heading">TRUSTED BY ENTERPRISES WORLDWIDE</span>
+                            <img src="image/logo3.png" alt="EPIC" class="trusted-logo logo-epic">
+                        </div>
+
+                        <!-- Logo 4: Alkem -->
+                        <div class="trusted-item">
+                            <img src="image/logo4.png" alt="Alkem" class="trusted-logo logo-alkem">
+                        </div>
+
+                        <!-- Logo 5: Accenture -->
+                        <div class="trusted-item">
+                            <img src="image/logo5.png" alt="accenture" class="trusted-logo logo-accenture">
+                        </div>
+
+                        <!-- & More Link -->
+                        <div class="trusted-item more-item">
+                            <a href="#solutions" class="more-link">& More</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Solutions Cards Section -->
+        <section class="solutions-section" id="solutions">
+
+            <div class="solutions-container">
+                <div class="solutions-header">
+                    <span class="solutions-badge">OUR AI-POWERED SOLUTIONS</span>
+                    <h2 class="solutions-title">Setu AI Solutions for Every Business Need</h2>
+                    <div class="solutions-title-line"></div>
+                </div>
+
+                <div class="solutions-grid">
+                    <!-- Card 1: Setu Health AI -->
+                    <div class="solution-card">
+                        <div class="card-image-box">
+                            <img src="image/card1.png" alt="Setu Health AI" class="card-img">
+                        </div>
+                        <div class="card-content">
+                            <h3 class="card-title">Setu Health AI</h3>
+                            <ul class="card-bullet-list">
+                                <li>Patient Intake Automation</li>
+                                <li>Insurance Verification</li>
+                                <li>Claims Processing</li>
+                                <li>Medical Document AI</li>
+                                <li>Clinical Workflow Automation</li>
+                            </ul>
+                            <a href="#contact" class="card-link">Learn More &rarr;</a>
+                        </div>
+                    </div>
+
+                    <!-- Card 2: Setu Education AI -->
+                    <div class="solution-card">
+                        <div class="card-image-box">
+                            <img src="image/card2.png" alt="Setu Education AI" class="card-img">
+                        </div>
+                        <div class="card-content">
+                            <h3 class="card-title">Setu Education AI</h3>
+                            <ul class="card-bullet-list">
+                                <li>AI Admission Assistant</li>
+                                <li>Student Helpdesk & Chatbots</li>
+                                <li>Attendance Automation</li>
+                                <li>Examination Workflows</li>
+                                <li>Placement & Career Services</li>
+                                <li>Faculty & Admin Automation</li>
+                            </ul>
+                            <a href="#contact" class="card-link">Learn More &rarr;</a>
+                        </div>
+                    </div>
+
+                    <!-- Card 3: Setu Legal AI -->
+                    <div class="solution-card">
+                        <div class="card-image-box">
+                            <img src="image/card3.png" alt="Setu Legal AI" class="card-img">
+                        </div>
+                        <div class="card-content">
+                            <h3 class="card-title">Setu Legal AI</h3>
+                            <ul class="card-bullet-list">
+                                <li>Contract Review & Analysis</li>
+                                <li>Legal Document Intelligence</li>
+                                <li>Compliance Monitoring</li>
+                                <li>Due Diligence Automation</li>
+                                <li>Legal Research Assistant</li>
+                            </ul>
+                            <a href="#contact" class="card-link">Learn More &rarr;</a>
+                        </div>
+                    </div>
+
+                    <!-- Card 4: Setu Cyber AI -->
+                    <div class="solution-card">
+                        <div class="card-image-box">
+                            <img src="image/card4.png" alt="Setu Cyber AI" class="card-img">
+                        </div>
+                        <div class="card-content">
+                            <h3 class="card-title">Setu Cyber AI</h3>
+                            <ul class="card-bullet-list">
+                                <li>SOC Automation</li>
+                                <li>Threat Detection & Analysis</li>
+                                <li>Incident Response Automation</li>
+                                <li>Vulnerability Management</li>
+                                <li>Compliance Monitoring</li>
+                                <li>Security Copilot</li>
+                            </ul>
+                            <a href="#contact" class="card-link">Learn More &rarr;</a>
+                        </div>
+                    </div>
+
+                    <!-- Card 5: Setu Enterprise AI -->
+                    <div class="solution-card">
+                        <div class="card-image-box">
+                            <img src="image/card5.png" alt="Setu Enterprise AI" class="card-img">
+                        </div>
+                        <div class="card-content">
+                            <h3 class="card-title">Setu Enterprise AI</h3>
+                            <ul class="card-bullet-list">
+                                <li>AI Agents & Copilots</li>
+                                <li>Workflow Automation</li>
+                                <li>Email Automation</li>
+                                <li>Knowledge Assistant</li>
+                                <li>Process Automation</li>
+                                <li>AI Strategy & Advisory</li>
+                            </ul>
+                            <a href="#contact" class="card-link">Learn More &rarr;</a>
+                        </div>
+                    </div>
+
+                    <!-- Card 6: Setu Document AI -->
+                    <div class="solution-card">
+                        <div class="card-image-box">
+                            <img src="image/card6.png" alt="Setu Document AI" class="card-img">
+                        </div>
+                        <div class="card-content">
+                            <h3 class="card-title">Setu Document AI</h3>
+                            <ul class="card-bullet-list">
+                                <li>OCR & Data Extraction</li>
+                                <li>Invoice & Form Processing</li>
+                                <li>Document Classification</li>
+                                <li>Data Validation</li>
+                                <li>Intelligent Indexing</li>
+                            </ul>
+                            <a href="#contact" class="card-link">Learn More &rarr;</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Industries We Serve Section -->
+                <div class="industries-serve-wrapper" id="industries">
+                    <h3 class="industries-badge">INDUSTRIES WE SERVE</h3>
+                    <div class="industries-card">
+                        <!-- 1. Healthcare -->
+                        <div class="industry-item">
+                            <div class="industry-icon-box">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                                    <rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect>
+                                    <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path>
+                                    <line x1="12" y1="11" x2="12" y2="15"></line>
+                                    <line x1="10" y1="13" x2="14" y2="13"></line>
+                                </svg>
+                            </div>
+                            <span class="industry-label">Healthcare</span>
+                        </div>
+
+                        <!-- 2. Education -->
+                        <div class="industry-item">
+                            <div class="industry-icon-box">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                                    <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+                                </svg>
+                            </div>
+                            <span class="industry-label">Education</span>
+                        </div>
+
+                        <!-- 3. Legal -->
+                        <div class="industry-item">
+                            <div class="industry-icon-box">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M12 3v18M3 7l4 8H1L5 7zM21 7l2 8h-6l4-8zM7 15a4 4 0 0 0 4 4M17 15a4 4 0 0 1-4 4"></path>
+                                </svg>
+                            </div>
+                            <span class="industry-label">Legal</span>
+                        </div>
+
+                        <!-- 4. Finance -->
+                        <div class="industry-item">
+                            <div class="industry-icon-box">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                                    <rect x="3" y="4" width="18" height="16" rx="2"></rect>
+                                    <circle cx="12" cy="12" r="3"></circle>
+                                    <path d="M12 9v1M12 14v1M16 12h-1M9 12H8"></path>
+                                </svg>
+                            </div>
+                            <span class="industry-label">Finance</span>
+                        </div>
+
+                        <!-- 5. Manufacturing -->
+                        <div class="industry-item">
+                            <div class="industry-icon-box">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M2 20h20M6 20V10l4-3 4 3v10M18 20V14l-4-3"></path>
+                                    <path d="M10 14h.01M10 17h.01"></path>
+                                </svg>
+                            </div>
+                            <span class="industry-label">Manufacturing</span>
+                        </div>
+
+                        <!-- 6. Insurance -->
+                        <div class="industry-item">
+                            <div class="industry-icon-box">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                                    <path d="m9 12 2 2 4-4"></path>
+                                </svg>
+                            </div>
+                            <span class="industry-label">Insurance</span>
+                        </div>
+
+                        <!-- 7. Retail -->
+                        <div class="industry-item">
+                            <div class="industry-icon-box">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                                    <circle cx="9" cy="21" r="1"></circle>
+                                    <circle cx="20" cy="21" r="1"></circle>
+                                    <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+                                </svg>
+                            </div>
+                            <span class="industry-label">Retail</span>
+                        </div>
+
+                        <!-- 8. Supply Chain -->
+                        <div class="industry-item">
+                            <div class="industry-icon-box">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                                    <circle cx="12" cy="12" r="3"></circle>
+                                    <circle cx="19" cy="5" r="2"></circle>
+                                    <circle cx="5" cy="5" r="2"></circle>
+                                    <circle cx="19" cy="19" r="2"></circle>
+                                    <circle cx="5" cy="19" r="2"></circle>
+                                    <line x1="12" y1="9" x2="19" y2="7"></line>
+                                    <line x1="12" y1="9" x2="5" y2="7"></line>
+                                    <line x1="12" y1="15" x2="19" y2="17"></line>
+                                    <line x1="12" y1="15" x2="5" y2="17"></line>
+                                </svg>
+                            </div>
+                            <span class="industry-label">Supply Chain</span>
+                        </div>
+
+                        <!-- 9. Government -->
+                        <div class="industry-item">
+                            <div class="industry-icon-box">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M3 21h18M3 10h18M5 10v11M9 10v11M15 10v11M19 10v11M12 3L2 10h20L12 3z"></path>
+                                </svg>
+                            </div>
+                            <span class="industry-label">Government</span>
+                        </div>
+
+                        <!-- 10. Enterprise -->
+                        <div class="industry-item">
+                            <div class="industry-icon-box">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M4 22h16M7 22V4a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v18"></path>
+                                    <path d="M11 6h2M11 10h2M11 14h2M11 18h2"></path>
+                                </svg>
+                            </div>
+                            <span class="industry-label">Enterprise</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Process Workflow Floating Card Block -->
+                <div class="process-card-block" id="process">
+                    <h3 class="process-badge">OUR PROVEN AI TRANSFORMATION PROCESS</h3>
+                    
+                    <div class="process-steps-grid">
+                        <!-- Dotted Connector Line -->
+                        <div class="process-line"></div>
+
+                        <!-- Step 1: Discover -->
+                        <div class="process-step">
+                            <div class="step-icon-circle">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                                    <circle cx="11" cy="11" r="8"></circle>
+                                    <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                                </svg>
+                            </div>
+                            <h4 class="step-title">
+                                <span class="step-badge-num">1</span> Discover
+                            </h4>
+                            <p class="step-desc">Understand your business challenges and goals.</p>
+                        </div>
+
+                        <!-- Step 2: Assess -->
+                        <div class="process-step">
+                            <div class="step-icon-circle">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                                    <polyline points="14 2 14 8 20 8"></polyline>
+                                    <line x1="16" y1="13" x2="8" y2="13"></line>
+                                    <line x1="16" y1="17" x2="8" y2="17"></line>
+                                    <polyline points="10 9 9 9 8 9"></polyline>
+                                </svg>
+                            </div>
+                            <h4 class="step-title">
+                                <span class="step-badge-num">2</span> Assess
+                            </h4>
+                            <p class="step-desc">Analyze processes and identify opportunities.</p>
+                        </div>
+
+                        <!-- Step 3: Design -->
+                        <div class="process-step">
+                            <div class="step-icon-circle">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M12 20h9"></path>
+                                    <path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"></path>
+                                </svg>
+                            </div>
+                            <h4 class="step-title">
+                                <span class="step-badge-num">3</span> Design
+                            </h4>
+                            <p class="step-desc">We design AI solutions and automation roadmap.</p>
+                        </div>
+
+                        <!-- Step 4: Develop -->
+                        <div class="process-step">
+                            <div class="step-icon-circle">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                                    <polyline points="16 18 22 12 16 6"></polyline>
+                                    <polyline points="8 6 2 12 8 18"></polyline>
+                                </svg>
+                            </div>
+                            <h4 class="step-title">
+                                <span class="step-badge-num">4</span> Develop
+                            </h4>
+                            <p class="step-desc">Build, test and integrate AI-powered solutions.</p>
+                        </div>
+
+                        <!-- Step 5: Deploy -->
+                        <div class="process-step">
+                            <div class="step-icon-circle">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"></path>
+                                    <path d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-3.05 11a22.35 22.35 0 0 1-3.95 2z"></path>
+                                </svg>
+                            </div>
+                            <h4 class="step-title">
+                                <span class="step-badge-num">5</span> Deploy
+                            </h4>
+                            <p class="step-desc">Deploy securely with change management.</p>
+                        </div>
+
+                        <!-- Step 6: Optimize -->
+                        <div class="process-step">
+                            <div class="step-icon-circle">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                                    <polyline points="23 6 13.5 15.5 8.5 10.5 1 18"></polyline>
+                                    <polyline points="17 6 23 6 23 12"></polyline>
+                                </svg>
+                            </div>
+                            <h4 class="step-title">
+                                <span class="step-badge-num">6</span> Optimize
+                            </h4>
+                            <p class="step-desc">Continuously monitor and optimize for better results.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Key Metrics Stats Strip -->
+                <div class="stats-strip-wrapper">
+                    <!-- 1. Projects Delivered -->
+                    <div class="stat-item">
+                        <div class="stat-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path></svg>
+                        </div>
+                        <div class="stat-content">
+                            <span class="stat-number">100+</span>
+                            <span class="stat-label">Projects Delivered</span>
+                        </div>
+                    </div>
+
+                    <!-- 2. Enterprise Clients -->
+                    <div class="stat-item">
+                        <div class="stat-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
+                        </div>
+                        <div class="stat-content">
+                            <span class="stat-number">40+</span>
+                            <span class="stat-label">Enterprise Clients</span>
+                        </div>
+                    </div>
+
+                    <!-- 3. Client Satisfaction -->
+                    <div class="stat-item">
+                        <div class="stat-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                        </div>
+                        <div class="stat-content">
+                            <span class="stat-number">98%</span>
+                            <span class="stat-label">Client Satisfaction</span>
+                        </div>
+                    </div>
+
+                    <!-- 4. Support & Monitoring -->
+                    <div class="stat-item">
+                        <div class="stat-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 18v-6a9 9 0 0 1 18 0v6"></path><path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3zM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z"></path></svg>
+                        </div>
+                        <div class="stat-content">
+                            <span class="stat-number">24/7</span>
+                            <span class="stat-label">Support & Monitoring</span>
+                        </div>
+                    </div>
+
+                    <!-- 5. Manual Work Reduction -->
+                    <div class="stat-item">
+                        <div class="stat-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"></polyline><polyline points="17 6 23 6 23 12"></polyline><path d="M18 20V12M12 20v-5M6 20v-3"></path></svg>
+                        </div>
+                        <div class="stat-content">
+                            <span class="stat-number">80%</span>
+                            <span class="stat-label">Manual Work Reduction</span>
+                        </div>
+                    </div>
+
+                    <!-- 6. Faster Process Execution -->
+                    <div class="stat-item">
+                        <div class="stat-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+                        </div>
+                        <div class="stat-content">
+                            <span class="stat-number">3-5x</span>
+                            <span class="stat-label">Faster Process Execution</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Contact CTA Banner Card with bannerr2.png -->
+                <div class="contact-cta-card" id="contact">
+                    <div class="contact-cta-grid">
+                        <!-- Left Side: Content & CTA -->
+                        <div class="contact-left">
+                            <h2 class="contact-title">Ready to Build<br>Your AI Bridge?</h2>
+                            <p class="contact-desc">
+                                Let's connect and create intelligent solutions that drive real business impact.
+                            </p>
+                            <a href="#contact-form" class="btn-contact-talk">
+                                Talk to Our AI Experts &rarr;
+                            </a>
+                        </div>
+
+                        <!-- Right Side: Contact Form -->
+                        <div class="contact-right">
+                            <form class="contact-form" id="contact-form" onsubmit="event.preventDefault(); alert('Thank you for contacting DaSetu AI! Our experts will reach out shortly.');">
+                                <div class="form-row">
+                                    <input type="text" placeholder="Full Name" class="form-input" required>
+                                    <input type="text" placeholder="Company" class="form-input" required>
+                                </div>
+                                <div class="form-row">
+                                    <input type="email" placeholder="Work Email" class="form-input" required>
+                                    <input type="tel" placeholder="Phone Number" class="form-input" required>
+                                </div>
+                                <div class="form-group">
+                                    <select class="form-select" required>
+                                        <option value="" disabled selected>Industry</option>
+                                        <option value="healthcare">Healthcare</option>
+                                        <option value="education">Education</option>
+                                        <option value="legal">Legal</option>
+                                        <option value="finance">Finance</option>
+                                        <option value="manufacturing">Manufacturing</option>
+                                        <option value="insurance">Insurance</option>
+                                        <option value="retail">Retail</option>
+                                        <option value="supply-chain">Supply Chain</option>
+                                        <option value="government">Government</option>
+                                        <option value="enterprise">Enterprise</option>
+                                    </select>
+                                </div>
+                                <div class="form-group">
+                                    <textarea placeholder="Message" class="form-textarea" rows="3" required></textarea>
+                                </div>
+                                <div class="form-submit-row">
+                                    <button type="submit" class="btn-send-message">
+                                        Send Message &rarr;
+                                    </button>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Main Footer Section -->
+    <footer class="site-footer">
+        <div class="footer-container">
+            <!-- Column 1: Brand Info -->
+            <div class="footer-col col-brand">
+                <a href="#home" class="footer-logo">
+                    <img src="image/logo.jpeg" alt="DaSetu AI Logo" class="footer-logo-img">
+                </a>
+                <p class="footer-description">
+                    Empowering enterprises with AI, intelligent automation and cybersecurity solutions to build a smarter and secure future.
+                </p>
+            </div>
+
+            <!-- Column 2: Solutions -->
+            <div class="footer-col">
+                <h4 class="footer-heading">Solutions</h4>
+                <ul class="footer-links">
+                    <li><a href="#solutions">Setu Health AI</a></li>
+                    <li><a href="#solutions">Setu Education AI</a></li>
+                    <li><a href="#solutions">Setu Legal AI</a></li>
+                    <li><a href="#solutions">Setu Cyber AI</a></li>
+                    <li><a href="#solutions">Setu Enterprise AI</a></li>
+                    <li><a href="#solutions">Setu Document AI</a></li>
+                </ul>
+            </div>
+
+            <!-- Column 3: Industries -->
+            <div class="footer-col">
+                <h4 class="footer-heading">Industries</h4>
+                <ul class="footer-links">
+                    <li><a href="#industries">Healthcare</a></li>
+                    <li><a href="#industries">Education</a></li>
+                    <li><a href="#industries">Legal</a></li>
+                    <li><a href="#industries">Finance</a></li>
+                    <li><a href="#industries">Manufacturing</a></li>
+                    <li><a href="#industries">More Industries</a></li>
+                </ul>
+            </div>
+
+            <!-- Column 4: Company -->
+            <div class="footer-col">
+                <h4 class="footer-heading">Company</h4>
+                <ul class="footer-links">
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#success">Success Stories</a></li>
+                    <li><a href="#careers">Careers</a></li>
+                    <li><a href="#blog">Blog</a></li>
+                    <li><a href="#contact">Contact Us</a></li>
+                </ul>
+            </div>
+
+            <!-- Column 5: Resources -->
+            <div class="footer-col col-resources">
+                <h4 class="footer-heading">Resources</h4>
+                <ul class="footer-links">
+                    <li><a href="#whitepapers">Whitepapers</a></li>
+                    <li><a href="#case-studies">Case Studies</a></li>
+                    <li><a href="#webinars">Webinars</a></li>
+                    <li><a href="#videos">Videos</a></li>
+                    <li><a href="#help">Help Center</a></li>
+                </ul>
+            </div>
+
+            <!-- Vertical Divider -->
+            <div class="footer-divider"></div>
+
+            <!-- Column 6: Stay Connected & Copyright -->
+            <div class="footer-col col-connected">
+                <h4 class="footer-heading">Stay Connected</h4>
+                <div class="social-icons">
+                    <!-- LinkedIn -->
+                    <a href="https://linkedin.com" target="_blank" rel="noopener" class="social-btn" aria-label="LinkedIn">
+                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.46 10.9v8.37H9.25V10.9H6.46M7.86 6.74a1.62 1.62 0 1 0 0 3.24 1.62 1.62 0 0 0 0-3.24z"/></svg>
+                    </a>
+                    <!-- YouTube -->
+                    <a href="https://youtube.com" target="_blank" rel="noopener" class="social-btn" aria-label="YouTube">
+                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M10 15l5.19-3L10 9v6m11.56-7.83c.13.47.22 1.1.28 1.9.07.8.1 1.49.1 2.09L22 12c0 2.19-.16 3.8-.44 4.83-.25.9-.83 1.48-1.73 1.73-.47.13-1.33.22-2.65.28-1.3.07-2.49.1-3.59.1L12 19c-4.19 0-6.8-.16-7.83-.44-.9-.25-1.48-.83-1.73-1.73-.13-.47-.22-1.1-.28-1.9-.07-.8-.1-1.49-.1-2.09L2 12c0-2.19.16-3.8.44-4.83.25-.9.83-1.48 1.73-1.73.47-.13 1.33-.22 2.65-.28 1.3-.07 2.49-.1 3.59-.1L12 5c4.19 0 6.8.16 7.83.44.9.25 1.48.83 1.73 1.73z"/></svg>
+                    </a>
+                    <!-- Email -->
+                    <a href="mailto:contact@dasetuai.com" class="social-btn" aria-label="Email">
+                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+                    </a>
+                </div>
+                <p class="copyright-text">&copy; 2025 DaSetu AI. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
